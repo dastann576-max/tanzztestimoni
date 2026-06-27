@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TANZZ STR Premium</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}html{scroll-behavior:smooth}
+body{background:#080808;color:#fff;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:
+radial-gradient(circle at 15% 20%,rgba(255,0,0,.22),transparent 30%),
+radial-gradient(circle at 85% 10%,rgba(255,70,70,.18),transparent 25%),
+linear-gradient(#080808,#180404)}
+nav{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;padding:16px 8%;background:#140606cc;backdrop-filter:blur(12px);border-bottom:1px solid #ff2b2b33}
+nav a{color:#fff;text-decoration:none;margin-left:18px}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
+h1{font-size:64px;color:#ff4040;text-shadow:0 0 20px #f00}
+.type{height:30px;color:#ff8d8d;font-weight:600}
+.btn{display:inline-block;margin:8px;padding:14px 24px;border-radius:40px;background:linear-gradient(90deg,#b30000,#ff2d2d);color:#fff;text-decoration:none;box-shadow:0 0 20px #f003;transition:.3s}
+.btn:hover{transform:translateY(-4px) scale(1.04)}
+.sec{padding:80px 8%}.title{text-align:center;color:#ff4d4d;font-size:36px;margin-bottom:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#181010cc;border:1px solid #ff2d2d33;padding:20px;border-radius:18px;backdrop-filter:blur(8px);transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 0 25px #f003}
+.gallery{column-count:3;column-gap:18px}
+.gallery img{width:100%;margin-bottom:18px;border-radius:18px;border:3px solid #ff2b2b;padding:4px;background:#111;break-inside:avoid;cursor:pointer;transition:.3s;box-shadow:0 0 20px #f003}
+.gallery img:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 0 35px #f006}
+@media(max-width:900px){.gallery{column-count:2}h1{font-size:48px}}
+@media(max-width:600px){.gallery{column-count:1}}
+details{background:#181010;padding:16px;border-radius:12px;margin:12px 0}summary{cursor:pointer;font-weight:600}
+#viewer{display:none;position:fixed;inset:0;background:#000d;align-items:center;justify-content:center;flex-direction:column}
+#viewer img{max-width:90%;max-height:80%;border-radius:12px;border:3px solid #ff4444}
+#close{margin-top:15px}
+footer{text-align:center;padding:30px;color:#aaa}
+</style></head><body>
+<nav><b style="color:#ff4444">TANZZ STR</b><div><a href="#layanan">Layanan</a><a href="#testi">Testimoni</a><a href="#faq">FAQ</a></div></nav>
+<section class="hero">
+<h1>TANZZ STR</h1>
+<div class="type" id="type"></div>
+<p style="max-width:700px;color:#ddd">Trusted Digital Service untuk Nomor Virtual (Nokos) dan Suntik Sosmed.</p>
+<a class="btn" href="http://lynk.id/tanzzkingnokos/0rl2qo6pzykx">📱 Order Nokos</a>
+<a class="btn" href="http://lynk.id/tanzzkingnokos/peo8vo1o8r9p">🚀 Order Suntik</a>
+</section>
+<section class="sec"><h2 class="title">Kenapa Memilih Kami?</h2><div class="cards">
+<div class="card">⚡<h3>Proses Cepat</h3><p>Pesanan diproses secepat mungkin.</p></div>
+<div class="card">🛡️<h3>Terpercaya</h3><p>Pelayanan konsisten dan ramah.</p></div>
+<div class="card">💬<h3>Fast Response</h3><p>Admin siap membantu.</p></div>
+<div class="card">💎<h3>Harga Terjangkau</h3><p>Paket sesuai kebutuhan.</p></div></div></section>
+<section id="layanan" class="sec"><h2 class="title">Layanan</h2><div class="cards"><div class="card"><h3>📱 Nokos</h3><a class="btn" href="http://lynk.id/tanzzkingnokos/0rl2qo6pzykx">Order</a></div><div class="card"><h3>🚀 Suntik</h3><a class="btn" href="http://lynk.id/tanzzkingnokos/peo8vo1o8r9p">Order</a></div></div></section>
+<section id="testi" class="sec"><h2 class="title">📸 Testimoni Pelanggan</h2><p style="text-align:center;color:#bbb;margin-bottom:20px">Masukkan screenshot ke folder <b>assets/testimoni</b>.</p><div class="gallery">
+<img src="assets/testimoni/1.jpg"><img src="assets/testimoni/2.jpg"><img src="assets/testimoni/3.jpg"><img src="assets/testimoni/4.jpg"><img src="assets/testimoni/5.jpg"><img src="assets/testimoni/6.jpg">
+</div></section>
+<section id="faq" class="sec"><h2 class="title">FAQ</h2>
+<details><summary>Apa itu Nokos?</summary><p>Nomor virtual untuk menerima OTP pada layanan yang didukung tanpa perlu SIM fisik.</p></details>
+<details><summary>Apa itu Suntik Sosmed?</summary><p>Layanan peningkatan followers, likes, dan views sesuai paket.</p></details>
+</section>
+<div id="viewer"><img id="vimg"><button class="btn" id="close">Tutup</button></div>
+<footer>©2026 TANZZ STR</footer>
+<script>
+const t=["Trusted Digital Service","Nomor Virtual","Suntik Sosmed","Fast Response"];let i=0;
+setInterval(()=>{document.getElementById("type").textContent=t[i++%t.length]},1500);document.getElementById("type").textContent=t[0];
+document.querySelectorAll(".gallery img").forEach(im=>im.onclick=()=>{vimg.src=im.src;viewer.style.display="flex"});
+close.onclick=()=>viewer.style.display="none";
+</script></body></html>
